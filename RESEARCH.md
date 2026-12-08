@@ -61,7 +61,7 @@ Findings, stated factually:
 
 **Recommendation (followed):** do not launch under the AutoScout name.
 The project was renamed to Idlepoint on 2026-12-07 after a two round
-name screen (see NAME-SCREEN-2026-12-07.md) found Idlepoint clear. This
+name screen found Idlepoint clear. This
 research is not legal advice.
 
 ## How Idlepoint is different

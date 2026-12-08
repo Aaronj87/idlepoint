@@ -18,14 +18,22 @@ key, no data leaving the computer.
 > and a two round name screen then found Idlepoint completely clear.
 > See [RESEARCH.md](RESEARCH.md) for the full findings.
 
-## Screenshots
+## What you see when it runs
 
-The two images below are layout placeholders that ship with the repo so
-the README renders correctly. Replace them with real captures after
-running the app.
-
-![Dashboard, light mode](docs/screenshots/dashboard-light.png)
-![Dashboard, dark mode](docs/screenshots/dashboard-dark.png)
+The app opens as a single two panel page, in light mode with a dark
+mode toggle in the header. On the left is the intake panel: one click
+sample business buttons, fields for the business name, industry, team
+size and labor cost, notes on operations and pain points, and a list of
+repetitive tasks with minutes per task and times per week. On the right
+is the results panel. Before you run anything it explains what will
+appear there. After you click "Run the assessment" it fills with a short
+summary, four headline cards (estimated savings per year, estimated
+hours freed per year, estimated net after year one costs, and the
+number of opportunities found), the quick wins, a savings bar chart,
+the ranked opportunity list with a step by step blueprint for each one,
+a current versus proposed workflow diagram with a score profile radar
+chart, the phased roadmap, the interactive ROI calculator, and a button
+to download the full report as a print ready HTML file.
 
 ## What it does
 
@@ -91,12 +99,18 @@ The full competitor and naming research is in [RESEARCH.md](RESEARCH.md).
 You need Python 3.10 or newer.
 
 ```bash
-git clone <your fork url> idlepoint-ai
-cd idlepoint-ai
-./run.sh
+git clone <your fork url>
+cd idlepoint
+bash run.sh
 ```
 
 Then open http://127.0.0.1:5000 in your browser.
+
+On Windows, run `run.ps1` in PowerShell instead of `run.sh`. It does
+the same thing: creates the virtual environment on first run, installs
+the requirements, and starts the app. The manual steps below also work
+in WSL; in plain Windows PowerShell or Command Prompt, use the
+`.venv\Scripts\` paths in place of `.venv/bin/`.
 
 Or by hand:
 
