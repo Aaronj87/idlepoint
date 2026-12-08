@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idlepoint - Automation Opportunity Finder</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="24" cy="24" r="12" fill="none" stroke="currentColor" stroke-width="2" opacity="0.55"/>
+      <circle cx="24" cy="24" r="4" fill="currentColor"/>
+      <path d="M24 24 L40 10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="brand-name">Idlepoint <span>AI</span></div>
+      <div class="brand-tag">Find the work worth automating</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="mode-badge" class="badge">Checking mode...</span>
+    <button id="theme-toggle" class="btn ghost" type="button">Dark mode</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="panel intake">
+    <h2>1. Describe the business</h2>
+    <div class="samples">
+      <p class="hint">Try a sample business first, one click fills the form:</p>
+      <div id="sample-buttons" class="sample-buttons"></div>
+    </div>
+    <form id="intake-form">
+      <label>Business name
+        <input type="text" id="f-name" placeholder="For example: Valley Freight Brokers">
+      </label>
+      <div class="row">
+        <label>Industry
+          <select id="f-industry">
+            <option value="general">General business</option>
+            <option value="logistics">Logistics and freight</option>
+            <option value="healthcare">Healthcare and dental</option>
+            <option value="ecommerce">E-commerce</option>
+            <option value="retail">Retail</option>
+            <option value="construction">Construction and trades</option>
+            <option value="manufacturing">Manufacturing</option>
+            <option value="professional_services">Professional services</option>
+            <option value="real_estate">Real estate</option>
+          </select>
+        </label>
+        <label>Team size
+          <input type="number" id="f-employees" min="1" max="10000" placeholder="12">
+        </label>
+        <label>Loaded labor cost, $ per hour
+          <input type="number" id="f-rate" min="5" max="500" step="1" value="30">
+        </label>
+      </div>
+      <label>What the business does
+        <textarea id="f-description" rows="3" placeholder="What you sell, who your customers are, roughly how much work comes in."></textarea>
+      </label>
+      <label>Day to day operations
+        <textarea id="f-operations" rows="3" placeholder="The regular work that keeps the business running."></textarea>
+      </label>
+      <label>Biggest pain points
+        <textarea id="f-pain" rows="3" placeholder="Where time gets wasted, what piles up, what people complain about."></textarea>
+      </label>
+      <label>Software already in use
+        <input type="text" id="f-software" placeholder="For example: QuickBooks, Gmail, Shopify, Excel">
+      </label>
+      <h3>Repetitive tasks</h3>
+      <p class="hint">Add the tasks that eat time. Minutes each time, and how many times a week across the whole business.</p>
+      <div id="task-rows"></div>
+      <button type="button" id="add-task" class="btn ghost">+ Add a task</button>
+      <button type="submit" class="btn primary big">Run the assessment</button>
+      <p class="hint" id="form-note">Demo mode needs no account and no API key. Nothing you type leaves this machine unless you configure an AI provider on the server.</p>
+    </form>
+  </section>
+
+  <section class="panel results" id="results-panel">
+    <div id="empty-state" class="empty">
+      <h2>2. Your assessment appears here</h2>
+      <p>Fill in the form, or click a sample business, and Idlepoint will rank the automation opportunities it finds, with the math shown for every number.</p>
+      <p>Every figure is an <strong>estimate</strong> built from stated assumptions. Nothing is presented as a verified result.</p>
+    </div>
+    <div id="results" class="hidden">
+      <div class="results-head">
+        <h2 id="r-title">Assessment</h2>
+        <span id="r-mode" class="badge"></span>
+      </div>
+      <p id="r-summary" class="summary"></p>
+      <div class="cards">
+        <div class="card"><div class="card-num" id="c-savings">$0</div><div class="card-label">Estimated savings per year</div></div>
+        <div class="card"><div class="card-num" id="c-hours">0</div><div class="card-label">Estimated hours freed per year</div></div>
+        <div class="card"><div class="card-num" id="c-net">$0</div><div class="card-label">Estimated net after year one costs</div></div>
+        <div class="card"><div class="card-num" id="c-count">0</div><div class="card-label">Opportunities found</div></div>
+      </div>
+
+      <h3>Quick wins</h3>
+      <div id="quick-wins" class="quick-wins"></div>
+
+      <h3>Savings by opportunity (estimated)</h3>
+      <div id="chart-bars"></div>
+
+      <h3>Opportunities, ranked by Automation Opportunity Score</h3>
+      <div id="opp-list"></div>
+
+      <h3>Workflow: now vs proposed</h3>
+      <label class="inline">Opportunity
+        <select id="wf-select"></select>
+      </label>
+      <div id="workflow-diagram"></div>
+      <div id="radar-wrap">
+        <h4>Score profile of the selected opportunity</h4>
+        <div id="chart-radar"></div>
+      </div>
+
+      <h3>Prioritized roadmap</h3>
+      <div id="roadmap"></div>
+
+      <h3>Interactive ROI calculator</h3>
+      <p class="hint">Move the sliders and every opportunity updates at once. This is the same math the engine uses, running in your browser.</p>
+      <div class="calc">
+        <label>Labor cost per hour: <strong id="calc-rate-val">$30</strong>
+          <input type="range" id="calc-rate" min="10" max="120" step="1" value="30">
+        </label>
+        <label>Share of task time automated: <strong id="calc-share-val">100%</strong> of the estimate
+          <input type="range" id="calc-share" min="30" max="130" step="5" value="100">
+        </label>
+        <label>Setup cost level: <strong id="calc-impl-val">100%</strong> of the estimate
+          <input type="range" id="calc-impl" min="40" max="250" step="10" value="100">
+        </label>
+        <div class="calc-totals">
+          <div>Estimated savings per year: <strong id="calc-savings">$0</strong></div>
+          <div>Estimated first year cost: <strong id="calc-cost">$0</strong></div>
+          <div>Estimated net, year one: <strong id="calc-net">$0</strong></div>
+        </div>
+        <div id="calc-table"></div>
+      </div>
+
+      <div class="export-row">
+        <button id="download-report" class="btn primary" type="button">Download the full assessment report</button>
+        <span class="hint">A print ready HTML file. Open it and print to PDF if you need one.</span>
+      </div>
+      <p class="disclaimer" id="r-disclaimer"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Idlepoint is an open source assessment tool. All savings figures are estimates with stated assumptions, not verified results.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

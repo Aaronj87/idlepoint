@@ -1,0 +1,14 @@
+[
+  "tests/test_engine.py::test_demo_mode_needs_no_environment",
+  "tests/test_engine.py::test_deterministic",
+  "tests/test_engine.py::test_every_opportunity_has_blueprint_and_assumptions",
+  "tests/test_engine.py::test_pattern_matching_dental",
+  "tests/test_engine.py::test_pattern_matching_ecommerce",
+  "tests/test_engine.py::test_pattern_matching_logistics",
+  "tests/test_engine.py::test_ranking_and_totals_consistency",
+  "tests/test_engine.py::test_report_contains_disclaimer_and_business",
+  "tests/test_engine.py::test_roi_math_hand_computed",
+  "tests/test_engine.py::test_roi_no_payback_when_running_cost_eats_savings",
+  "tests/test_engine.py::test_score_bounds_and_cap",
+  "tests/test_engine.py::test_unmatched_task_becomes_custom_opportunity"
+]

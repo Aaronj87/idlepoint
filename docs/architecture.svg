@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Segoe UI, system-ui, sans-serif">
+  <rect width="900" height="430" fill="#f4f3fb"/>
+  <text x="450" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#1d2130">Idlepoint architecture</text>
+
+  <rect x="30" y="70" width="250" height="120" rx="10" fill="#ffffff" stroke="#6c4bd8" stroke-width="2"/>
+  <text x="155" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2130">Browser UI</text>
+  <text x="155" y="122" text-anchor="middle" font-size="12" fill="#565e75">Intake form and samples</text>
+  <text x="155" y="140" text-anchor="middle" font-size="12" fill="#565e75">Dashboard, charts, diagrams</text>
+  <text x="155" y="158" text-anchor="middle" font-size="12" fill="#565e75">ROI calculator (same math)</text>
+  <text x="155" y="176" text-anchor="middle" font-size="12" fill="#565e75">Vanilla HTML, CSS, JS</text>
+
+  <rect x="330" y="70" width="240" height="120" rx="10" fill="#ffffff" stroke="#6c4bd8" stroke-width="2"/>
+  <text x="450" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2130">Flask app (app.py)</text>
+  <text x="450" y="122" text-anchor="middle" font-size="12" fill="#565e75">GET / and /api/samples</text>
+  <text x="450" y="140" text-anchor="middle" font-size="12" fill="#565e75">POST /api/analyze</text>
+  <text x="450" y="158" text-anchor="middle" font-size="12" fill="#565e75">POST /api/report</text>
+  <text x="450" y="176" text-anchor="middle" font-size="12" fill="#565e75">GET /api/config (mode only)</text>
+
+  <rect x="620" y="70" width="250" height="120" rx="10" fill="#ffffff" stroke="#e8a13a" stroke-width="2"/>
+  <text x="745" y="98" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2130">Optional AI provider</text>
+  <text x="745" y="122" text-anchor="middle" font-size="12" fill="#565e75">OpenAI compatible endpoint</text>
+  <text x="745" y="140" text-anchor="middle" font-size="12" fill="#565e75">Cloud API or local (Ollama)</text>
+  <text x="745" y="158" text-anchor="middle" font-size="12" fill="#565e75">Words the summary only</text>
+  <text x="745" y="176" text-anchor="middle" font-size="12" fill="#565e75">Key from environment only</text>
+
+  <rect x="330" y="240" width="240" height="120" rx="10" fill="#ffffff" stroke="#6c4bd8" stroke-width="2"/>
+  <text x="450" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2130">Deterministic engine</text>
+  <text x="450" y="292" text-anchor="middle" font-size="12" fill="#565e75">Pattern matching and scoring</text>
+  <text x="450" y="310" text-anchor="middle" font-size="12" fill="#565e75">ROI formulas, roadmap, quick wins</text>
+  <text x="450" y="328" text-anchor="middle" font-size="12" fill="#565e75">idlepoint/engine.py</text>
+
+  <rect x="30" y="240" width="250" height="120" rx="10" fill="#ffffff" stroke="#1e9e6a" stroke-width="2"/>
+  <text x="155" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2130">Pattern knowledge base</text>
+  <text x="155" y="292" text-anchor="middle" font-size="12" fill="#565e75">10 automation patterns</text>
+  <text x="155" y="310" text-anchor="middle" font-size="12" fill="#565e75">Costs, scores, blueprints, risks</text>
+  <text x="155" y="328" text-anchor="middle" font-size="12" fill="#565e75">idlepoint/knowledge.py</text>
+
+  <rect x="620" y="240" width="250" height="120" rx="10" fill="#ffffff" stroke="#1e9e6a" stroke-width="2"/>
+  <text x="745" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2130">Report builder</text>
+  <text x="745" y="292" text-anchor="middle" font-size="12" fill="#565e75">Self contained HTML report</text>
+  <text x="745" y="310" text-anchor="middle" font-size="12" fill="#565e75">Print to PDF from the browser</text>
+  <text x="745" y="328" text-anchor="middle" font-size="12" fill="#565e75">idlepoint/report.py</text>
+
+  <path d="M280 130 L330 130" stroke="#565e75" stroke-width="2" marker-end="url(#ah)"/>
+  <path d="M570 110 L620 110" stroke="#565e75" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <path d="M450 190 L450 240" stroke="#565e75" stroke-width="2" marker-end="url(#ah)"/>
+  <path d="M330 300 L280 300" stroke="#565e75" stroke-width="2" marker-end="url(#ah)"/>
+  <path d="M570 300 L620 300" stroke="#565e75" stroke-width="2" marker-end="url(#ah)"/>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#565e75"/></marker></defs>
+  <text x="450" y="405" text-anchor="middle" font-size="12" fill="#565e75">Demo mode uses everything except the dashed AI provider box, and needs no key.</text>
+</svg>

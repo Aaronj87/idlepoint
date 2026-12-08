@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Automation Assessment - Valley Freight Brokers</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; color: #1c2333; margin: 40px auto; max-width: 820px; padding: 0 20px; line-height: 1.5; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; border-bottom: 3px solid #6c4bd8; padding-bottom: 4px; margin-top: 36px; }
+  h3 { font-size: 17px; margin-bottom: 2px; }
+  h4 { font-size: 14px; margin: 14px 0 4px; text-transform: uppercase; letter-spacing: 0.04em; color: #5546a8; }
+  .brand { color: #6c4bd8; font-weight: bold; letter-spacing: 0.08em; font-size: 13px; text-transform: uppercase; }
+  .meta { color: #5a6379; font-size: 13px; }
+  table { border-collapse: collapse; margin: 8px 0; }
+  th, td { border: 1px solid #d5d9e4; padding: 5px 12px; text-align: left; font-size: 14px; }
+  th { background: #f0eefc; }
+  .totals { background: #f6f5fd; border: 1px solid #d9d3f5; padding: 14px 18px; border-radius: 8px; }
+  .disclaimer { background: #fdf6e3; border: 1px solid #e8d48b; padding: 10px 14px; border-radius: 8px; font-size: 13px; }
+  .opp { border-top: 1px solid #e2e5ee; padding-top: 10px; }
+  @media print { body { margin: 10px; } .opp { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+<p class="brand">Idlepoint - Automation Assessment</p>
+<h1>Valley Freight Brokers</h1>
+<p class="meta">Industry: Logistics and freight &nbsp;|&nbsp; Team size: 14 &nbsp;|&nbsp; Assessment produced in demo mode (deterministic rule based engine, no AI model used).</p>
+<p class="disclaimer"><strong>Estimates, not verified results.</strong> Every figure in this assessment is an estimate built from the assumptions shown with it. Nothing here is a verified result. Real savings depend on your actual volumes, wages and tools.</p>
+<h2>Summary</h2>
+<p>This assessment found 6 automation opportunities for Valley Freight Brokers, with an estimated $80,509 a year in labor savings (about 2,515 hours) if all of them were put in place. The strongest single opportunity is Email triage, sorting and draft replies. Every figure is an estimate based on the assumptions listed with each opportunity, not a verified result.</p>
+<div class="totals">
+  <p><strong>Estimated gross savings if all opportunities are adopted:</strong> $80,510 per year<br>
+  <strong>Estimated time freed:</strong> 2,515 hours per year<br>
+  <strong>Estimated first year cost of all of them together:</strong> $12,428<br>
+  <strong>Estimated net position after year one:</strong> $68,082</p>
+</div>
+<h2>Quick wins</h2>
+<ul><li>Email triage, sorting and draft replies (score 88)</li><li>Recurring report and spreadsheet generation (score 87)</li><li>Invoice intake and accounts payable processing (score 86)</li></ul>
+<h2>Prioritized roadmap</h2>
+<h4>Phase 1: Quick wins (weeks 1-4)</h4><p>Low complexity, fast payback. Start here to build confidence.</p><ul><li>Email triage, sorting and draft replies</li><li>Recurring report and spreadsheet generation</li><li>Invoice intake and accounts payable processing</li><li>Data entry and copying between systems</li><li>Lead follow-up and CRM updates</li><li>Quote and proposal first drafts</li></ul>
+<h2>Opportunities in detail</h2>
+
+<section class="opp">
+  <h3>1. Email triage, sorting and draft replies</h3>
+  <p class="meta">Category: Admin &nbsp;|&nbsp; Opportunity Score: <strong>88 / 100</strong>
+     &nbsp;|&nbsp; Feasibility: 90 / 100 &nbsp;|&nbsp; Complexity: 1 / 5
+     &nbsp;|&nbsp; Risk: 2 / 5</p>
+  <table>
+    <tr><th>Estimated hours saved per year</th><td>561</td></tr>
+    <tr><th>Estimated gross savings per year</th><td>$17,971</td></tr>
+    <tr><th>Estimated first year cost</th><td>$1,440</td></tr>
+    <tr><th>Estimated net, first year</th><td>$16,531</td></tr>
+    <tr><th>Estimated ROI, first year</th><td>1148.0%</td></tr>
+    <tr><th>Estimated payback</th><td>about 0.8 months</td></tr>
+  </table>
+  <h4>Workflow, before and after</h4>
+  <p><strong>Now:</strong> Every message lands in one inbox &rarr; Staff read and sort each one &rarr; Routine replies are typed from scratch &rarr; Urgent items wait behind routine ones</p>
+  <p><strong>Proposed:</strong> Messages are classified on arrival &rarr; Routine categories are labeled and routed &rarr; Draft replies are prepared for common questions &rarr; Staff review, edit and send &rarr; Urgent items are flagged at the top</p>
+  <h4>Implementation blueprint</h4>
+  <ol><li>List the five to eight categories your inbox actually receives</li><li>Set up labels or folders for each category</li><li>Connect a classifier: rules first, then an LLM for the rest</li><li>Add draft reply templates the model fills in for the top three categories</li><li>Keep send authority with staff for the first month, then review what can go out on its own</li></ol>
+  <h4>Recommended tools</h4>
+  <ul><li>Gmail or Outlook rules plus an automation tool (n8n, Make, Zapier)</li><li>An LLM for classification and drafting</li></ul>
+  <h4>Recommended models and AI use</h4>
+  <ul><li>GPT-4o-mini class model, or a local Llama 3.1 8B through Ollama for privacy</li><li>Simple keyword rules handle the obvious categories before the model sees anything</li></ul>
+  <h4>Risks</h4>
+  <ul><li>A misclassified urgent message can sit too long</li><li>Drafts can sound off brand if templates are not reviewed early</li></ul>
+  <h4>Human approval requirements</h4>
+  <ul><li>Staff send every reply themselves until accuracy is proven</li><li>Anything about pricing, complaints or legal topics always goes to a person</li></ul>
+  <h4>Assumptions behind the numbers</h4>
+  <ul><li>Loaded labor cost of $32 per hour (pay plus overhead), as entered.</li><li>The automation takes over about 60% of the task time. The rest still needs a person.</li><li>Setup cost of about $1,200 one time, plus about $20 a month in tools and hosting.</li><li>Based on the task figures you entered: 6 minutes each, 180 times a week.</li><li>Savings are estimates from these assumptions, not verified results.</li></ul>
+</section>
+
+
+<section class="opp">
+  <h3>2. Recurring report and spreadsheet generation</h3>
+  <p class="meta">Category: Admin &nbsp;|&nbsp; Opportunity Score: <strong>87 / 100</strong>
+     &nbsp;|&nbsp; Feasibility: 90 / 100 &nbsp;|&nbsp; Complexity: 1 / 5
+     &nbsp;|&nbsp; Risk: 1 / 5</p>
+  <table>
+    <tr><th>Estimated hours saved per year</th><td>187</td></tr>
+    <tr><th>Estimated gross savings per year</th><td>$5,990</td></tr>
+    <tr><th>Estimated first year cost</th><td>$1,180</td></tr>
+    <tr><th>Estimated net, first year</th><td>$4,810</td></tr>
+    <tr><th>Estimated ROI, first year</th><td>407.7%</td></tr>
+    <tr><th>Estimated payback</th><td>about 2.1 months</td></tr>
+  </table>
+  <h4>Workflow, before and after</h4>
+  <p><strong>Now:</strong> Staff pull numbers from several systems &rarr; They paste them into a spreadsheet &rarr; Formulas and formatting are fixed by hand &rarr; The report goes out late, or gets skipped</p>
+  <p><strong>Proposed:</strong> A scheduled job pulls the numbers itself &rarr; It fills the same template every time &rarr; A short summary is drafted automatically &rarr; Staff glance, approve and send</p>
+  <h4>Implementation blueprint</h4>
+  <ol><li>Freeze the report layout so it stops changing week to week</li><li>List exactly where every number comes from</li><li>Build the scheduled pull and template fill</li><li>Add a plain language summary line for the three numbers that matter most</li><li>Send a draft to the owner for a one click approve</li></ol>
+  <h4>Recommended tools</h4>
+  <ul><li>A small Python script or n8n flow on a schedule</li><li>Google Sheets or Excel templates as the output</li><li>Email or Slack delivery</li></ul>
+  <h4>Recommended models and AI use</h4>
+  <ul><li>No AI model required for the numbers</li><li>Optional LLM to write the short plain language summary at the top</li></ul>
+  <h4>Risks</h4>
+  <ul><li>If a source system changes its export, the report can go quietly stale</li><li>Wrong numbers sent confidently are worse than a late report</li></ul>
+  <h4>Human approval requirements</h4>
+  <ul><li>Owner approves the report before it goes to anyone outside the business</li></ul>
+  <h4>Assumptions behind the numbers</h4>
+  <ul><li>Loaded labor cost of $32 per hour (pay plus overhead), as entered.</li><li>The automation takes over about 80% of the task time. The rest still needs a person.</li><li>Setup cost of about $1,000 one time, plus about $15 a month in tools and hosting.</li><li>Based on the task figures you entered: 45 minutes each, 6 times a week.</li><li>Savings are estimates from these assumptions, not verified results.</li></ul>
+</section>
+
+
+<section class="opp">
+  <h3>3. Invoice intake and accounts payable processing</h3>
+  <p class="meta">Category: Finance &nbsp;|&nbsp; Opportunity Score: <strong>86 / 100</strong>
+     &nbsp;|&nbsp; Feasibility: 88 / 100 &nbsp;|&nbsp; Complexity: 2 / 5
+     &nbsp;|&nbsp; Risk: 2 / 5</p>
+  <table>
+    <tr><th>Estimated hours saved per year</th><td>936</td></tr>
+    <tr><th>Estimated gross savings per year</th><td>$29,952</td></tr>
+    <tr><th>Estimated first year cost</th><td>$3,088</td></tr>
+    <tr><th>Estimated net, first year</th><td>$26,864</td></tr>
+    <tr><th>Estimated ROI, first year</th><td>869.9%</td></tr>
+    <tr><th>Estimated payback</th><td>about 1.0 months</td></tr>
+  </table>
+  <h4>Workflow, before and after</h4>
+  <p><strong>Now:</strong> Invoice arrives by email or paper &rarr; Staff open it and read the amounts &rarr; Amounts are typed into the accounting system &rarr; Someone checks it against the order &rarr; Payment is scheduled by hand</p>
+  <p><strong>Proposed:</strong> Invoice lands in a watched inbox or folder &rarr; Software extracts vendor, amounts and due date &rarr; It is matched against the order automatically &rarr; Staff approve exceptions only &rarr; Approved invoices are posted and scheduled</p>
+  <h4>Implementation blueprint</h4>
+  <ol><li>Create one inbox or upload folder where every invoice arrives</li><li>Connect an extraction step that pulls vendor, invoice number, totals and due date</li><li>Add a matching rule: invoice total must agree with the order or load record within a set tolerance</li><li>Route matches to the accounting system as draft bills, and mismatches to a human review queue</li><li>Turn on a weekly summary of what was processed and what needed review</li></ol>
+  <h4>Recommended tools</h4>
+  <ul><li>n8n or Make for the workflow</li><li>Tesseract OCR or Azure AI Document Intelligence for extraction</li><li>Your accounting package API (QuickBooks, Xero)</li></ul>
+  <h4>Recommended models and AI use</h4>
+  <ul><li>A mid size LLM (GPT-4o-mini class, or a local Llama 3.1 8B) to sanity check extracted totals</li><li>Deterministic rules for matching, the model never approves a payment</li></ul>
+  <h4>Risks</h4>
+  <ul><li>Misread amounts on poor quality scans can post a wrong bill</li><li>Duplicate invoices from the same vendor can be paid twice without a duplicate check</li></ul>
+  <h4>Human approval requirements</h4>
+  <ul><li>A person approves any invoice above a dollar limit you set</li><li>A person reviews every mismatch before payment</li></ul>
+  <h4>Assumptions behind the numbers</h4>
+  <ul><li>Loaded labor cost of $32 per hour (pay plus overhead), as entered.</li><li>The automation takes over about 80% of the task time. The rest still needs a person.</li><li>Setup cost of about $2,500 one time, plus about $49 a month in tools and hosting.</li><li>Based on the task figures you entered: 18 minutes each, 75 times a week.</li><li>Savings are estimates from these assumptions, not verified results.</li></ul>
+</section>
+
+
+<section class="opp">
+  <h3>4. Data entry and copying between systems</h3>
+  <p class="meta">Category: Operations &nbsp;|&nbsp; Opportunity Score: <strong>82 / 100</strong>
+     &nbsp;|&nbsp; Feasibility: 85 / 100 &nbsp;|&nbsp; Complexity: 2 / 5
+     &nbsp;|&nbsp; Risk: 2 / 5</p>
+  <table>
+    <tr><th>Estimated hours saved per year</th><td>397</td></tr>
+    <tr><th>Estimated gross savings per year</th><td>$12,730</td></tr>
+    <tr><th>Estimated first year cost</th><td>$2,160</td></tr>
+    <tr><th>Estimated net, first year</th><td>$10,570</td></tr>
+    <tr><th>Estimated ROI, first year</th><td>489.3%</td></tr>
+    <tr><th>Estimated payback</th><td>about 1.7 months</td></tr>
+  </table>
+  <h4>Workflow, before and after</h4>
+  <p><strong>Now:</strong> Information arrives in one system or document &rarr; Staff open the second system &rarr; They retype the same information &rarr; Typos slip in and are found later, if at all</p>
+  <p><strong>Proposed:</strong> Information is entered once, in one place &rarr; The automation copies it to the other systems &rarr; Fields are checked against simple rules &rarr; Only failures land in a review list</p>
+  <h4>Implementation blueprint</h4>
+  <ol><li>Pick the single source of truth for each kind of record</li><li>Map every field from the source to each destination</li><li>Build the copy flow with an automation tool or the vendors&#x27; APIs</li><li>Add validation rules (required fields, formats, totals) that stop bad records</li><li>Run old and new side by side for two weeks, then retire the manual copy</li></ol>
+  <h4>Recommended tools</h4>
+  <ul><li>n8n, Make or Zapier for system to system moves</li><li>Vendor APIs or scheduled CSV exports where no API exists</li><li>A small Python script for stubborn cases</li></ul>
+  <h4>Recommended models and AI use</h4>
+  <ul><li>Rules and field mapping do most of the work</li><li>Optional LLM step to clean messy free text fields before they move</li></ul>
+  <h4>Risks</h4>
+  <ul><li>A bad field mapping quietly spreads wrong data to every system</li><li>Vendor API limits or changes can pause the flow</li></ul>
+  <h4>Human approval requirements</h4>
+  <ul><li>A person reviews the failure list daily at first</li><li>Changes to field mappings need a second pair of eyes</li></ul>
+  <h4>Assumptions behind the numbers</h4>
+  <ul><li>Loaded labor cost of $32 per hour (pay plus overhead), as entered.</li><li>The automation takes over about 85% of the task time. The rest still needs a person.</li><li>Setup cost of about $1,800 one time, plus about $30 a month in tools and hosting.</li><li>Based on the task figures you entered: 6 minutes each, 90 times a week.</li><li>Savings are estimates from these assumptions, not verified results.</li></ul>
+</section>
+
+
+<section class="opp">
+  <h3>5. Lead follow-up and CRM updates</h3>
+  <p class="meta">Category: Sales &nbsp;|&nbsp; Opportunity Score: <strong>81 / 100</strong>
+     &nbsp;|&nbsp; Feasibility: 86 / 100 &nbsp;|&nbsp; Complexity: 2 / 5
+     &nbsp;|&nbsp; Risk: 2 / 5</p>
+  <table>
+    <tr><th>Estimated hours saved per year</th><td>225</td></tr>
+    <tr><th>Estimated gross savings per year</th><td>$7,211</td></tr>
+    <tr><th>Estimated first year cost</th><td>$2,140</td></tr>
+    <tr><th>Estimated net, first year</th><td>$5,071</td></tr>
+    <tr><th>Estimated ROI, first year</th><td>236.9%</td></tr>
+    <tr><th>Estimated payback</th><td>about 2.9 months</td></tr>
+  </table>
+  <h4>Workflow, before and after</h4>
+  <p><strong>Now:</strong> An inquiry arrives &rarr; It waits until someone has time &rarr; A follow-up is typed by hand, or forgotten &rarr; The CRM is updated later, from memory</p>
+  <p><strong>Proposed:</strong> The inquiry is logged the moment it arrives &rarr; A first reply goes out within minutes &rarr; Follow-ups run on a set schedule until a reply comes in &rarr; Every touch is recorded in the CRM automatically</p>
+  <h4>Implementation blueprint</h4>
+  <ol><li>Connect every inquiry source (web form, email, phone log) to the CRM</li><li>Write a three message follow-up sequence in your own words</li><li>Automate the send schedule and stop on any reply</li><li>Add automatic CRM logging for every send, open and reply</li><li>Give the owner a weekly list of warm leads that need a personal call</li></ol>
+  <h4>Recommended tools</h4>
+  <ul><li>Your CRM (HubSpot, Pipedrive, Salesforce) workflows</li><li>Email sequences through the CRM or a tool like Instantly</li><li>An LLM to personalize the first line from the inquiry</li></ul>
+  <h4>Recommended models and AI use</h4>
+  <ul><li>GPT-4o-mini class model for light personalization</li><li>Templates carry the message, the model only adjusts the opening</li></ul>
+  <h4>Risks</h4>
+  <ul><li>Over automated follow-up can feel like spam and hurt the brand</li><li>Old or bought contact lists can create legal exposure, only follow up with people who asked</li></ul>
+  <h4>Human approval requirements</h4>
+  <ul><li>A person reviews the sequence wording before it ever sends</li><li>Any lead that replies gets a human from that point on</li></ul>
+  <h4>Assumptions behind the numbers</h4>
+  <ul><li>Loaded labor cost of $32 per hour (pay plus overhead), as entered.</li><li>The automation takes over about 65% of the task time. The rest still needs a person.</li><li>Setup cost of about $1,600 one time, plus about $45 a month in tools and hosting.</li><li>Based on the task figures you entered: 10 minutes each, 40 times a week.</li><li>Savings are estimates from these assumptions, not verified results.</li></ul>
+</section>
+
+
+<section class="opp">
+  <h3>6. Quote and proposal first drafts</h3>
+  <p class="meta">Category: Sales &nbsp;|&nbsp; Opportunity Score: <strong>79 / 100</strong>
+     &nbsp;|&nbsp; Feasibility: 80 / 100 &nbsp;|&nbsp; Complexity: 2 / 5
+     &nbsp;|&nbsp; Risk: 2 / 5</p>
+  <table>
+    <tr><th>Estimated hours saved per year</th><td>208</td></tr>
+    <tr><th>Estimated gross savings per year</th><td>$6,656</td></tr>
+    <tr><th>Estimated first year cost</th><td>$2,420</td></tr>
+    <tr><th>Estimated net, first year</th><td>$4,236</td></tr>
+    <tr><th>Estimated ROI, first year</th><td>175.0%</td></tr>
+    <tr><th>Estimated payback</th><td>about 3.8 months</td></tr>
+  </table>
+  <h4>Workflow, before and after</h4>
+  <p><strong>Now:</strong> A request for a quote arrives &rarr; Staff hunt for the last similar quote &rarr; Prices are looked up and typed in &rarr; The quote goes out hours or days later</p>
+  <p><strong>Proposed:</strong> The request creates a draft quote at once &rarr; Line items are filled from the current price list &rarr; A cover note is drafted from the request details &rarr; Staff check the numbers and send</p>
+  <h4>Implementation blueprint</h4>
+  <ol><li>Put the current price list in one maintained table</li><li>Build a quote template that pulls from that table</li><li>Connect the request form or inbox so drafts start automatically</li><li>Add a draft cover note step using the request details</li><li>Track quote turnaround time before and after</li></ol>
+  <h4>Recommended tools</h4>
+  <ul><li>A quote template fed by your price list</li><li>An LLM to draft the cover note and scope text</li><li>Your CRM to log and send</li></ul>
+  <h4>Recommended models and AI use</h4>
+  <ul><li>GPT-4o-mini class model for drafting text</li><li>Prices always come from your price table, never from the model</li></ul>
+  <h4>Risks</h4>
+  <ul><li>A stale price table produces wrong quotes at speed</li><li>Scope wording the model drafts can promise more than you deliver</li></ul>
+  <h4>Human approval requirements</h4>
+  <ul><li>Staff check and send every quote, nothing goes out unreviewed</li></ul>
+  <h4>Assumptions behind the numbers</h4>
+  <ul><li>Loaded labor cost of $32 per hour (pay plus overhead), as entered.</li><li>The automation takes over about 60% of the task time. The rest still needs a person.</li><li>Setup cost of about $2,000 one time, plus about $35 a month in tools and hosting.</li><li>Based on the task figures you entered: 10 minutes each, 40 times a week.</li><li>Savings are estimates from these assumptions, not verified results.</li></ul>
+</section>
+
+<p class="meta">Generated by Idlepoint. Figures are estimates with stated assumptions. Review each blueprint with the people who do the work before committing money.</p>
+</body>
+</html>
